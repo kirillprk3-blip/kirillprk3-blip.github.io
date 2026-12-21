@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jarvis Holo — голографический дисплей | Кирилл Прокопьев</title>
+    <meta
+      name="description"
+      content="Научно-исследовательская работа Кирилла Прокопьева по созданию интерактивного голографического дисплея Jarvis Holo на принципе AIRR: оптический симулятор, 129 600 траекторий лучей и управление жестами. В разработке."
+    />
+    <link rel="canonical" href="https://kirillprk3-blip.github.io/holo.html" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://hooplabs.ru/#founder",
+            "name": "Кирилл Денисович Прокопьев",
+            "alternateName": ["Кирилл Прокопьев", "Kirill Prokopiev"],
+            "jobTitle": "Предприниматель, создатель HoopLabs",
+            "url": "https://hooplabs.ru/founder"
+          },
+          {
+            "@type": "WebPage",
+            "url": "https://kirillprk3-blip.github.io/holo.html",
+            "name": "Jarvis Holo — научная работа Кирилла Прокопьева",
+            "inLanguage": "ru",
+            "author": { "@id": "https://hooplabs.ru/#founder" }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="index.html">Кирилл Прокопьев</a>
+        <nav aria-label="Основная навигация">
+          <a href="index.html">Главная</a>
+          <a href="hooplabs.html">HoopLabs</a>
+          <a href="jarvis.html">Jarvis</a>
+          <a href="holo.html" aria-current="page">Holo</a>
+          <a href="projects.html">Проекты</a>
+          <a href="press.html">Пресс-кит</a>
+        </nav>
+      </header>
+
+      <p class="eyebrow">Научная работа · оптика и компьютерное зрение · в разработке</p>
+      <h1>Jarvis Holo</h1>
+      <p class="subtitle">Исследователь — Кирилл Прокопьев · Принцип AIRR · 129 600 траекторий лучей</p>
+      <p class="lead">
+        Научно-исследовательская работа по созданию настольного интерактивного голографического дисплея, который
+        формирует <strong>действительное изображение прямо в воздухе</strong> над столом (технология AIRR —
+        ретроотражение), с бесконтактным управлением жестами рук через компьютерное зрение.
+      </p>
+
+      <div class="card notice" style="margin-top:24px">
+        <p class="body"><strong>Статус проекта: в разработке.</strong> Завершён расчётный этап, изучены научные публикации и написан оптический симулятор на TypeScript с численной проверкой 129 600 траекторий световых лучей. Физический прототип настольного стенда находится на следующем этапе сборки и оптических измерений.</p>
+      </div>
+
+      <div class="stats">
+        <div class="card"><p class="stat-val">129 600</p><p class="stat-lbl">численно проверенных траекторий лучей</p></div>
+        <div class="card"><p class="stat-val">AIRR</p><p class="stat-lbl">светоделитель 45° + ретрорефлектор, масштаб 1:1</p></div>
+        <div class="card"><p class="stat-val">TypeScript</p><p class="stat-lbl">собственный оптический 3D-симулятор</p></div>
+        <div class="card"><p class="stat-val">CV</p><p class="stat-lbl">план бесконтактного управления жестами</p></div>
+      </div>
+
+      <section>
+        <h2>Как работает технология</h2>
+        <div class="grid-2">
+          <article class="card">
+            <p class="tag">Оптическая схема</p>
+            <h3>Действительное изображение в воздухе</h3>
+            <p class="body">В отличие от пирамидок Pepper’s Ghost (которые строят виртуальное отражение за стеклом), связка наклонного светоделителя и ретроотражающей плёнки собирает лучи от каждого пикселя в симметричной точке перед установкой в пустом пространстве.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Моделирование</p>
+            <h3>Оптический симулятор и апертуры</h3>
+            <p class="body">Собственное геометрическое ядро на TypeScript рассчитывает прямую и обратную трассировку от позиции обоих глаз, проверяет границы апертур, зону обзора и долю полезного светового потока до закупки физической оптики.</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <h2>Дорожная карта исследования</h2>
+        <div class="card">
+          <ul class="list">
+            <li><strong>Сделано:</strong> анализ научных работ по AIRR и альтернативам (DCRA / ASKA3D, линзы), расчёт геометрии минимального макета и настольного стенда, оптический симулятор и 129 600 проверенных траекторий.</li>
+            <li><strong>Следующий этап:</strong> сборка проверочного оптического макета, проверка фокусировки на кальке и измерение реального возврата и резкости плёнки на камеру.</li>
+            <li><strong>Дальше:</strong> настольный корпус, локальная 3D-сцена и калибровка отслеживания кисти через компьютерное зрение для управления воздушным интерфейсом руками.</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer>
+        <span>© 2026 Кирилл Прокопьев · Санкт-Петербург</span>
+        <span><a href="index.html">На главную</a> · <a href="projects.html">Другие проекты →</a></span>
+      </footer>
+    </div>
+  </body>
+</html>

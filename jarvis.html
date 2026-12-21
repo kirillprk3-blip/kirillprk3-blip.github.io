@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jarvis — голосовой ИИ-ассистент | Кирилл Прокопьев</title>
+    <meta
+      name="description"
+      content="Jarvis — B2C голосовой ИИ-ассистент, разрабатываемый Кириллом Прокопьевым: аппаратная станция с 7 микрофонами, локальное распознавание речи, перебивание голосом, облачное ядро 24/7, мобильное веб-приложение и Telegram-бот."
+    />
+    <link rel="canonical" href="https://kirillprk3-blip.github.io/jarvis.html" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://hooplabs.ru/#founder",
+            "name": "Кирилл Денисович Прокопьев",
+            "alternateName": ["Кирилл Прокопьев", "Kirill Prokopiev"],
+            "jobTitle": "Предприниматель, создатель HoopLabs",
+            "url": "https://hooplabs.ru/founder"
+          },
+          {
+            "@type": "WebPage",
+            "url": "https://kirillprk3-blip.github.io/jarvis.html",
+            "name": "Jarvis — голосовой ИИ-ассистент Кирилла Прокопьева",
+            "inLanguage": "ru",
+            "author": { "@id": "https://hooplabs.ru/#founder" }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="wrap">
+      <header>
+        <a class="brand" href="index.html">Кирилл Прокопьев</a>
+        <nav aria-label="Основная навигация">
+          <a href="index.html">Главная</a>
+          <a href="hooplabs.html">HoopLabs</a>
+          <a href="jarvis.html" aria-current="page">Jarvis</a>
+          <a href="holo.html">Holo</a>
+          <a href="projects.html">Проекты</a>
+          <a href="press.html">Пресс-кит</a>
+        </nav>
+      </header>
+
+      <p class="eyebrow">B2C · голосовой ИИ-ассистент</p>
+      <h1>Jarvis</h1>
+      <p class="subtitle">Автор и разработчик — Кирилл Прокопьев · Станция · ядро 24/7 · веб · Telegram</p>
+      <p class="lead">
+        Персональный голосовой ИИ-ассистент в духе Тони Старка, который понимает естественную речь и отвечает
+        голосом в реальном времени. Объединяет аппаратную голосовую станцию на <strong>7 микрофонов</strong>,
+        круглосуточное облачное ядро, мобильное веб-приложение и Telegram-бот в одну систему.
+      </p>
+
+      <div class="stats">
+        <div class="card"><p class="stat-val">7</p><p class="stat-lbl">микрофонов в кольцевом массиве станции</p></div>
+        <div class="card"><p class="stat-val">24/7</p><p class="stat-lbl">облачное ядро, задачи и календарь</p></div>
+        <div class="card"><p class="stat-val">&lt; 300 мс</p><p class="stat-lbl">быстрые локальные команды без LLM</p></div>
+        <div class="card"><p class="stat-val">4 канала</p><p class="stat-lbl">станция, ядро, мобильный веб, Telegram</p></div>
+      </div>
+
+      <section>
+        <h2>Ключевые инженерные компоненты</h2>
+        <div class="grid-2">
+          <article class="card">
+            <p class="tag">Аппаратная станция</p>
+            <h3>Локальный Vosk и перебивание голосом</h3>
+            <p class="body">Станция снимает звук с кольцевого массива из 7 микрофонов, локально распознаёт речь через Vosk, фильтрует собственное эхо и поддерживает мгновенное перебивание (barge-in) голосом или кнопкой.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Потоковый ответ</p>
+            <h3>Нарезка по предложениям и офлайн-фолбэк</h3>
+            <p class="body">Ответ языковой модели нарезается по предложениям в реальном времени, озвучивается через потоковый синтез с локальным кэшем и автоматически переключается на офлайн-синтез Piper при обрыве сети.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Повседневные функции</p>
+            <h3>Календарь, задачи, музыка и компьютер</h3>
+            <p class="body">Ассистент ведёт календарь и задачи, управляет музыкой (совместно с AirPlay через ALSA dmix) и компьютером, а также отслеживает рабочие проекты Кирилла.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Экосистема</p>
+            <h3>Мобильное веб-приложение и Telegram</h3>
+            <p class="body">Помимо настольной станции, диалог с Jarvis доступен с телефона через мобильный веб-интерфейс и Telegram-бот, подключённые к единому ядру.</p>
+          </article>
+        </div>
+      </section>
+
+      <footer>
+        <span>© 2026 Кирилл Прокопьев · Санкт-Петербург</span>
+        <span><a href="index.html">На главную</a> · <a href="holo.html">Следующий проект: Jarvis Holo →</a></span>
+      </footer>
+    </div>
+  </body>
+</html>
